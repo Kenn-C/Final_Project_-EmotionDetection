@@ -1,4 +1,4 @@
-# Final_Project-EmotionDetection
+# oaqjp-final-project-emb-ai
 
 A Python web application that detects emotions in text using the Watson NLP EmotionPredict library, deployed via Flask.
 
